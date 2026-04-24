@@ -6,17 +6,19 @@ jobs:
         name: job1
         runs-on: ubuntu-latest
         steps:
-        - name: step1
-          run: echo "Hello from job1"
+        - name: setup python
+          uses: actions/setup-python@v4
+          with:
+            python-version: 3.9
     job2:
         name: job2
         runs-on: windows-latest
         steps:
         -  name: step2
-           run: echo "Hello fron job2"
+           run: echo "24/04/26"
     job3:
         runs-on: ubuntu-latest
         steps:
         -  name: step 3
-           run: echo "Hello from job3"
+           run: echo "24/04/26"
            
