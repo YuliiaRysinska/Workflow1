@@ -11,3 +11,14 @@ jobs:
           echo ${{ github.workspace }}
           echo $GITHUB_WORKSPACE
           
+      - name: clean-data
+        run: |
+            cd ModelCleaning
+            la -al
+            pip install pandas
+            python cleandata.py
+      - name: train_model
+        runs: |
+            pip instal scikit-learn joblib
+            python ModelCleaning/train_test.py
+
