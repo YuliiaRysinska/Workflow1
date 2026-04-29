@@ -1,0 +1,12 @@
+name: CI
+
+on: workflow_dispatch
+
+jobs:
+    jobs:
+      runs-on: ubuntus-latest
+      steps:
+      - uses: actions/checkout@v4
+      - run: | 
+          echo ${{ github.workspace }}
+          echo $GITHUB_WORKSPACE
